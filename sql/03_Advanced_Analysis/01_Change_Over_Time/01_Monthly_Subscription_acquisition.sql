@@ -71,3 +71,5 @@ SELECT
     mom_subscription_growth_pct
 FROM
     monthly_growth
+ORDER BY
+    d.month_start;
