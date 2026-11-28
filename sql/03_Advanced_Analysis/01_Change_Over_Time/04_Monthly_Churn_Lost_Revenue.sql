@@ -3,24 +3,22 @@
 Analysis: Monthly Subscription Cancellations & Lost Revenue
 ===============================================================================
 
-Business Question:
-How many subscriptions and accounts cancel each month, how much recurring revenue is lost, and how does the churn trend evolve?
+How many subscriptions are cancelled each month, how many accounts experience cancellations, and how much recurring revenue is lost?
 
 Key Metrics:
-- Churned Subscriptions
-- Churned Accounts
+- cancelled Subscriptions
+- accounts with cancellations
 - Lost MRR
 - Lost ARR
-- Customer Churn Rate (%)
 - Month-over-Month Change in Lost MRR (%)
 ===============================================================================
  */
 WITH
-    churned_subscriptions AS (
+    subscription_aggregations AS (
         SELECT
             d.month_start,
-            COUNT(subscription_id) AS churned_subscriptions,
-            COUNT(DISTINCT account_id) AS churned_accounts,
+            COUNT(subscription_id) AS cancelled_subscriptions,
+            COUNT(DISTINCT account_id) AS accounts_with_cancellations,
             COALESCE(SUM(mrr_amount), 0) AS lost_mrr,
             COALESCE(SUM(arr_amount), 0) AS lost_arr
         FROM
@@ -34,21 +32,6 @@ WITH
     )
 SELECT
     *,
-    ROUND(
-        100.0 * (
-            churned_accounts - LAG(churned_accounts) OVER (
-                ORDER BY
-                    month_start
-            )
-        ) / NULLIF(
-            LAG(churned_accounts) OVER (
-                ORDER BY
-                    month_start
-            ),
-            0
-        ),
-        2
-    ) AS mom_churned_accounts_change_pct,
     ROUND(
         100.0 * (
             lost_mrr - LAG(lost_mrr) OVER (
@@ -65,4 +48,4 @@ SELECT
         2
     ) AS mom_lost_mrr_change_pct
 FROM
-    churned_subscriptions
+    subscription_aggregations;

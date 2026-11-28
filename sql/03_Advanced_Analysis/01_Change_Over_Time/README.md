@@ -42,7 +42,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 
 ### 4. Monthly Subscription Cancellations & Lost Revenue
 
-- **Business Question:** How many subscriptions and accounts cancel each month, how much recurring revenue is lost, and how does the churn trend evolve?
+- **Business Question:** How many subscriptions are cancelled each month, how many accounts experience cancellations, and how much recurring revenue is lost?
 - **SQL File:** `04_Monthly_Churn_Lost_Revenue.sql`
 - **Key Metrics:**
     - Churned Subscriptions
