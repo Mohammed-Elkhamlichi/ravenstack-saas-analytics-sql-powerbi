@@ -48,4 +48,6 @@ SELECT
         2
     ) AS mom_lost_mrr_change_pct
 FROM
-    subscription_aggregations;
+    subscription_aggregations
+ORDER BY
+    month_start;
