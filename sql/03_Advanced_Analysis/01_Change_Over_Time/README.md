@@ -55,12 +55,12 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 5. Monthly Account Signups & Seat Footprint
 
 - **Business Question:** How do new account registrations and their initial seat allocations evolve over time?
-- **SQL File:** `05_Monthly_Account_Seat_Footprint.sql`
+- **SQL File:** [Monthly Account Signups & Seat Footprint](./05_Monthly_Account_Seat_Footprint.sql)
 - **Key Metrics:**
     - New Account Signups
     - Total Initial Seats
     - Average Initial Seats per Account
-- **Status:** In Progress
+- **Status:** Completed
 
 ### 6. Monthly Product Feature Usage
 
@@ -71,7 +71,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Active Subscriptions Using Features
     - Usage by Feature
     - Feature Adoption (%)
-- **Status:** Not Started
+- **Status:** In Progress
 
 ### 7. Monthly Customer Support Activity
 
