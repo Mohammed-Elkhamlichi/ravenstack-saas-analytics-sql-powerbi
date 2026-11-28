@@ -29,3 +29,5 @@ FROM
     )
 GROUP BY
     d.month_start
+ORDER BY
+    d.month_start;
