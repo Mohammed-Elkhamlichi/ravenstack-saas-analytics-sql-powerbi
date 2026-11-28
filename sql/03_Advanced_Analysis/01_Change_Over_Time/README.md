@@ -16,7 +16,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - New Accounts
     - New MRR
     - Month-over-Month Growth (%)
-- **Status:** In Progress
+- **Status:** Completed
 
 ### 2. Monthly Active Recurring Revenue
 
@@ -27,7 +27,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Active Subscriptions
     - Active MRR
     - Active ARR
-- **Status:** Not Started
+- **Status:** Completed
 
 ### 3. Subscription Plan & Billing Mix
 
@@ -38,20 +38,19 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - New MRR by Plan
     - Subscription Mix (%)
     - Billing Frequency Distribution
-- **Status:** Not Started
+- **Status:** Completed
 
 ### 4. Monthly Subscription Cancellations & Lost Revenue
 
 - **Business Question:** How many subscriptions are cancelled each month, how many accounts experience cancellations, and how much recurring revenue is lost?
-- **SQL File:** `04_Monthly_Churn_Lost_Revenue.sql`
+- **SQL File:** [Monthly Subscription Cancellations & Lost Revenue](./04_Monthly_Cancellations_Lost_Revenue.sql)
 - **Key Metrics:**
-    - Churned Subscriptions
-    - Churned Accounts
+    - Cancelled Subscriptions
+    - Accounts With Cancellations
     - Lost MRR
     - Lost ARR
-    - Customer Churn Rate (%)
     - Month-over-Month Change in Lost MRR (%)
-- **Status:** Not Started
+- **Status:** Completed
 
 ### 5. Monthly Account Signups & Seat Footprint
 
@@ -61,7 +60,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - New Account Signups
     - Total Initial Seats
     - Average Initial Seats per Account
-- **Status:** Not Started
+- **Status:** In Progress
 
 ### 6. Monthly Product Feature Usage
 
