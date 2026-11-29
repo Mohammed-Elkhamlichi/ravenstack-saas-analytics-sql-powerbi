@@ -65,13 +65,13 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 6. Monthly Product Feature Usage
 
 - **Business Question:** How does product usage evolve over time, and which features generate the highest engagement across active subscriptions?
-- **SQL File:** `06_Monthly_Feature_Usage.sql`
+- **SQL File:** [Monthly Product Feature Usage](./06_Monthly_Feature_Usage.sql)
 - **Key Metrics:**
     - Total Feature Usage
     - Active Subscriptions Using Features
     - Usage by Feature
-    - Feature Adoption (%)
-- **Status:** In Progress
+    - Average Usage Per Subscription
+- **Status:** Completed
 
 ### 7. Monthly Customer Support Activity
 
