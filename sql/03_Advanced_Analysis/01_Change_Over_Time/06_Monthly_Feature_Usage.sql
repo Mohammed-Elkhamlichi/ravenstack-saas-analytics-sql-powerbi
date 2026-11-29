@@ -7,7 +7,7 @@ How does product usage evolve over time, and which features generate the highest
 
 Key Metrics:
 - Total Feature Usage
-- Active Subscriptions Using Features
+- Subscriptions Using Features
 - Usage by Feature
 - Average Usage Per Subscription
 ===============================================================================
