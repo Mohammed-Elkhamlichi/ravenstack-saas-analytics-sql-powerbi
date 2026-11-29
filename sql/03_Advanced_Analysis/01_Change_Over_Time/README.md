@@ -76,13 +76,13 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 7. Monthly Customer Support Activity
 
 - **Business Question:** How does customer support demand evolve over time, particularly regarding total ticket volume and high-severity issues?
-- **SQL File:** `07_Monthly_Support_Activity.sql`
+- **SQL File:** [Monthly Customer Support Activity](./07_Monthly_Support_Activity.sql)
 - **Key Metrics:**
     - Total Support Tickets
     - High-Severity Tickets
     - Urgent Tickets
-    - Ticket Severity Distribution (%)
-- **Status:** Not Started
+    - Ticket Priority Distribution (%)
+- **Status:** Completed
 
 ---
 
