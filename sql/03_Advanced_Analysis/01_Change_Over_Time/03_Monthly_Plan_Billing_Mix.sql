@@ -1,6 +1,6 @@
 /*
 ===============================================================================
-Analysis: Subscription Plan & Billing Mix
+Analysis: Monthly Subscription Plan & Billing Mix
 ===============================================================================
 
 Business Question:
