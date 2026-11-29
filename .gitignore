@@ -15,3 +15,6 @@ Thumbs.db
 Scripts/
 # 
 00_Project_Documentation/
+.venv
+python/
+exports/

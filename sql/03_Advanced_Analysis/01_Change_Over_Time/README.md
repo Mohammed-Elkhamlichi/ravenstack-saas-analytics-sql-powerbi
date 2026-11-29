@@ -18,6 +18,18 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Month-over-Month Growth (%)
 - **Status:** Completed
 
+  | ticket_id | priority | submitted_date | status |
+  | --- | --- | --- | --- |
+  | TKT-1042 | urgent | 2026-10-04 | open |
+  | TKT-1043 | high | 2026-10-05 | resolved |
+  | TKT-1044 | medium | 2026-10-06 | in_progress |
+- **Key Findings**
+    - **Trend:** Describe how new subscriptions evolve over time.
+    - **Highest Month:** Identify the month with the highest acquisition.
+    - **Observation:** Explain any significant increases or decreases.
+
+- **Business Implications**
+
 ### 2. Monthly Active Recurring Revenue
 
 - **Business Question:** How do active accounts, Monthly Recurring Revenue (MRR), and Annual Recurring Revenue (ARR) evolve month over month?
@@ -98,10 +110,89 @@ Each business question will follow the same analytical process:
 6. **Trend Analysis:** Examine month-over-month changes and identify significant patterns.
 7. **Business Interpretation:** Translate findings into meaningful business insights.
 
+```txt
+Key Finding: What happened?
+
+Business Implication: Why does it matter?
+
+Recommendation: What should the business do?
+```
+
 ## Key Findings
 
-To be documented after completing the analyses.
+### 1. Monthly Subscription Acquisition
+
+- **Trend:** Describe how new subscriptions evolve over time.
+- **Highest Month:** Identify the month with the highest acquisition.
+- **Observation:** Explain any significant increases or decreases.
+
+### 2. Monthly Active Recurring Revenue
+
+- **Trend:** Describe how Active MRR and ARR evolve.
+- **Observation:** Identify significant revenue changes.
+
+### 3. Subscription Plan & Billing Mix
+
+- **Popular Plan:** Identify the plan attracting the most subscriptions.
+- **Billing Preference:** Compare monthly and annual billing.
+- **Observation:** Highlight changes in subscription mix.
+
+### 4. Monthly Subscription Cancellations & Lost Revenue
+
+- **Trend:** Describe cancellation and lost revenue patterns.
+- **Observation:** Identify months with unusually high lost MRR.
+
+### 5. Monthly Account Signups & Seat Footprint
+
+- **Trend:** Describe account registration growth.
+- **Observation:** Explain changes in initial seat allocation.
+
+### 6. Monthly Product Feature Usage
+
+- **Trend:** Describe product usage over time.
+- **Popular Features:** Identify the most frequently used features.
+- **Observation:** Highlight changes in feature usage.
+
+### 7. Monthly Customer Support Activity
+
+- **Trend:** Describe support ticket volume.
+- **Priority:** Identify changes in urgent and high-priority tickets.
+- **Observation:** Highlight unusual support demand.
+
+---
 
 ## Business Implications
 
-To be documented after interpreting the results and identifying potential business risks and opportunities.
+### 1. Customer Acquisition
+
+Explain what acquisition trends suggest about RavenStack's growth.
+
+### 2. Revenue Performance
+
+Explain what MRR, ARR, and lost revenue trends suggest about financial performance.
+
+### 3. Subscription Performance
+
+Discuss plan preferences, billing patterns, and cancellation risks.
+
+### 4. Product Engagement
+
+Explain what feature usage suggests about customer engagement.
+
+### 5. Customer Support
+
+Discuss what ticket volume and priority distribution suggest about customer support demand.
+
+---
+
+## Recommendations
+
+Document actionable recommendations based on the findings.
+
+## Overall Business Insights
+
+Summarize the most important findings across all seven analyses.
+
+## Overall Recommendations
+
+Present the main actions RavenStack should consider based on the combined findings.
