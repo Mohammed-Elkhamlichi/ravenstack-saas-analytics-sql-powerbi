@@ -22,7 +22,7 @@ WITH
             -- total new subscriptions
             COUNT(subscription_id) AS new_subscriptions,
             -- total new subscribing_accounts
-            COUNT(DISTINCT account_id) AS subscribing_accounts,
+            COUNT(DISTINCT account_id) AS new_subscribing_accounts,
             -- total new Monthly Recurring Revenue MRR
             ROUND(COALESCE(SUM(mrr_amount), 0), 2) AS new_mrr
         FROM
@@ -63,7 +63,7 @@ WITH
     )
 SELECT
     month_start,
-    subscribing_accounts,
+    new_subscribing_accounts,
     new_subscriptions,
     new_mrr,
     previous_month_subscriptions,
@@ -72,4 +72,4 @@ SELECT
 FROM
     monthly_growth
 ORDER BY
-    d.month_start;
+    month_start;
