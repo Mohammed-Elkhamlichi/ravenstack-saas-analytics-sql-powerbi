@@ -18,11 +18,6 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Month-over-Month Growth (%)
 - **Status:** Completed
 
-  | ticket_id | priority | submitted_date | status |
-  | --- | --- | --- | --- |
-  | TKT-1042 | urgent | 2026-10-04 | open |
-  | TKT-1043 | high | 2026-10-05 | resolved |
-  | TKT-1044 | medium | 2026-10-06 | in_progress |
 - **Key Findings**
     - **Trend:** Describe how new subscriptions evolve over time.
     - **Highest Month:** Identify the month with the highest acquisition.
