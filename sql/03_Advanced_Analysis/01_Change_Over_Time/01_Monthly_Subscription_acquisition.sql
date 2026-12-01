@@ -65,10 +65,10 @@ SELECT
     month_start,
     new_subscribing_accounts,
     new_subscriptions,
-    new_mrr,
     previous_month_subscriptions,
     subscriptions_growth,
-    mom_subscription_growth_pct
+    mom_subscription_growth_pct,
+    new_mrr,
 FROM
     monthly_growth
 ORDER BY
