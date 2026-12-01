@@ -10,14 +10,6 @@ Thumbs.db
 *.pbix.bak
 
 # Others
-.project
-.dbeaver/
-Scripts/
-
 00_Project_Documentation/
-
 .venv
-
 python/
-
-exports/
