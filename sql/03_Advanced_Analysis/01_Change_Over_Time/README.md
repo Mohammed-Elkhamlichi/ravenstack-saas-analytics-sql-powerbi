@@ -20,7 +20,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Status:** Completed
 
 - **Power BI Dashboard**
-    - ![View Dashboard Screenshot](/assets/chart-line.png)
+    - ![View Dashboard Screenshot](/assets/01_Change_Over_Time_Dashboard.png)
 
     - [Download Power BI Report](/powerbi/RavenStack_Change_Over_Time.pbix)
 
