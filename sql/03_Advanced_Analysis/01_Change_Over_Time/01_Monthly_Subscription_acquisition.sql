@@ -68,7 +68,7 @@ SELECT
     previous_month_subscriptions,
     subscriptions_growth,
     mom_subscription_growth_pct,
-    new_mrr,
+    new_mrr
 FROM
     monthly_growth
 ORDER BY
