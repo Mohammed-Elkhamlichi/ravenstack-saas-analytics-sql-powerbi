@@ -9,7 +9,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 1. Monthly Subscription Acquisition
 
 - **Business Question:** How many new subscriptions and accounts does RavenStack acquire each month, how much new MRR do they generate, and how does acquisition evolve over time?
-- **SQL Analysis:** [View SQL Query](./01_Monthly_Subscription_acquisition.sql)
+- **SQL Analysis:** [View SQL Query](./sql/01_Monthly_Subscription_acquisition.sql)
 - **SQL View:** `reporting.vw_monthly_subscription_acquisition`
 
 - **Key Metrics:**
@@ -20,18 +20,34 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Status:** Completed
 
 - **Power BI Dashboard**
-    - ![View Dashboard Screenshot](/assets/01_Change_Over_Time_Dashboard.png)
+    - ![View Dashboard Screenshot](./Images/01_Change_Over_Time_Dashboard.png)
 
-    - [Download Power BI Report](/powerbi/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
 
 - **Key Findings:**
+    - RavenStack acquired approximately 5,000 new subscriptions and 3,000 new accounts over the analyzed period.
+
+    - Total new MRR generated across the analyzed months reached approximately $11.34 million.
+
+    - Monthly subscription acquisition followed a strong upward trend, increasing from 3 subscriptions in the first month to 953 in the latest month.
+
+    - New MRR also increased considerably over time, reaching approximately $2.27 million in the latest month.
+
+    - Subscription acquisition recorded a latest month-over-month growth rate of 55.72%.
 
 - **Business Implications:**
+    - The sustained increase in new subscriptions indicates significant improvement in subscription acquisition over the analyzed period.
+
+    - The growth in new MRR suggests that the increase in subscription volume is accompanied by higher recurring revenue generation.
+
+    - The substantial increase in acquisition during the later months warrants further investigation to identify the factors driving this growth, such as marketing campaigns, referral channels, pricing changes, or improvements in the sales process.
+
+    - RavenStack should investigate whether this acquisition growth is sustainable and monitor customer retention to determine whether newly acquired subscriptions translate into long-term recurring revenue.
 
 ### 2. Monthly Active Recurring Revenue
 
 - **Business Question:** How do active accounts, Monthly Recurring Revenue (MRR), and Annual Recurring Revenue (ARR) evolve month over month?
-- **SQL File:** [Monthly Active MRR & ARR](./02_Monthly_Active_MRR_ARR.sql)
+- **SQL File:** [Monthly Active MRR & ARR](./sql/02_Monthly_Active_MRR_ARR.sql)
 - **Key Metrics:**
     - Active Accounts
     - Active Subscriptions
@@ -42,7 +58,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 3. Subscription Plan & Billing Mix
 
 - **Business Question:** How does the distribution of new subscriptions and recurring revenue change across subscription plans (Basic, Pro, Enterprise) and billing frequencies (Monthly vs. Annual)?
-- **SQL File:** [Subscription Plan & Billing Mix](./03_Monthly_Plan_Billing_Mix.sql)
+- **SQL File:** [Subscription Plan & Billing Mix](./sql/03_Monthly_Plan_Billing_Mix.sql)
 - **Key Metrics:**
     - New Subscriptions by Plan
     - New MRR by Plan
@@ -53,7 +69,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 4. Monthly Subscription Cancellations & Lost Revenue
 
 - **Business Question:** How many subscriptions are cancelled each month, how many accounts experience cancellations, and how much recurring revenue is lost?
-- **SQL File:** [Monthly Subscription Cancellations & Lost Revenue](./04_Monthly_Cancellations_Lost_Revenue.sql)
+- **SQL File:** [Monthly Subscription Cancellations & Lost Revenue](./sql/04_Monthly_Cancellations_Lost_Revenue.sql)
 - **Key Metrics:**
     - Cancelled Subscriptions
     - Accounts With Cancellations
@@ -65,7 +81,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 5. Monthly Account Signups & Seat Footprint
 
 - **Business Question:** How do new account registrations and their initial seat allocations evolve over time?
-- **SQL File:** [Monthly Account Signups & Seat Footprint](./05_Monthly_Account_Seat_Footprint.sql)
+- **SQL File:** [Monthly Account Signups & Seat Footprint](./sql/05_Monthly_Account_Seat_Footprint.sql)
 - **Key Metrics:**
     - New Account Signups
     - Total Initial Seats
@@ -75,7 +91,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 6. Monthly Product Feature Usage
 
 - **Business Question:** How does product usage evolve over time, and which features generate the highest engagement across active subscriptions?
-- **SQL File:** [Monthly Product Feature Usage](./06_Monthly_Feature_Usage.sql)
+- **SQL File:** [Monthly Product Feature Usage](./sql/06_Monthly_Feature_Usage.sql)
 - **Key Metrics:**
     - Total Feature Usage
     - Active Subscriptions Using Features
@@ -86,7 +102,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 7. Monthly Customer Support Activity
 
 - **Business Question:** How does customer support demand evolve over time, particularly regarding total ticket volume and high-severity issues?
-- **SQL File:** [Monthly Customer Support Activity](./07_Monthly_Support_Activity.sql)
+- **SQL File:** [Monthly Customer Support Activity](./sql/07_Monthly_Support_Activity.sql)
 - **Key Metrics:**
     - Total Support Tickets
     - High-Severity Tickets
