@@ -25,7 +25,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
 
 - **Key Findings:**
-    - RavenStack acquired approximately 5,000 new subscriptions and 3,000 new accounts over the analyzed period.
+    - RavenStack acquired approximately 5,000 new subscriptions and 3,000 new subscribing accounts over the analyzed period.
 
     - Total new MRR generated across the analyzed months reached approximately $11.34 million.
 

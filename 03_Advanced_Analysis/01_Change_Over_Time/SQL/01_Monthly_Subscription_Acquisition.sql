@@ -76,3 +76,9 @@ CREATE OR REPLACE VIEW
         ORDER BY
             month_start
     );
+
+
+SELECT
+    COUNT(DISTINCT account_id)
+FROM
+    analytics.fact_subscriptions;
