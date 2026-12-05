@@ -46,6 +46,15 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Active Subscriptions
     - Active MRR
     - Active ARR
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/02_Monthly_Active_MRR_ARR.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+
+- **Business Implications:**
+
 - **Status:** _In Progress_
 
 ### 3. Subscription Plan & Billing Mix

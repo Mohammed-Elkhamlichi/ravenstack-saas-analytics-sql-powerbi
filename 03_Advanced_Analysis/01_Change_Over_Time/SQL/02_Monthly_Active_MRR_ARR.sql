@@ -14,20 +14,23 @@ Key Metrics:
 - Active ARR
 ===============================================================================
  */
-SELECT
-    d.month_start,
-    COUNT(s.subscription_id) AS active_subscriptions,
-    COUNT(DISTINCT s.account_id) AS active_accounts,
-    ROUND(COALESCE(SUM(s.mrr_amount), 0), 2) AS active_mrr,
-    ROUND(COALESCE(SUM(s.arr_amount), 0), 2) AS active_arr
-FROM
-    analytics.dim_dates d
-    LEFT JOIN analytics.fact_subscriptions s ON s.start_date <= d.month_end
-    AND (
-        s.end_date IS NULL
-        OR s.end_date > d.month_end
+CREATE OR REPLACE VIEW
+    reporting.vw_monthly_active_mrr_arr AS (
+        SELECT
+            d.month_start,
+            COUNT(s.subscription_id) AS active_subscriptions,
+            COUNT(DISTINCT s.account_id) AS active_accounts,
+            ROUND(COALESCE(SUM(s.mrr_amount), 0), 2) AS active_mrr,
+            ROUND(COALESCE(SUM(s.arr_amount), 0), 2) AS active_arr
+        FROM
+            analytics.dim_dates d
+            LEFT JOIN analytics.fact_subscriptions s ON s.start_date <= d.month_end
+            AND (
+                s.end_date IS NULL
+                OR s.end_date > d.month_end
+            )
+        GROUP BY
+            d.month_start
+        ORDER BY
+            d.month_start
     )
-GROUP BY
-    d.month_start
-ORDER BY
-    d.month_start;
