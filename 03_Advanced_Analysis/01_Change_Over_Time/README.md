@@ -14,7 +14,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 
 - **Key Metrics:**
     - New Subscriptions
-    - New Accounts
+    - New Subscribing Accounts
     - New MRR
     - Month-over-Month Growth (%)
 
