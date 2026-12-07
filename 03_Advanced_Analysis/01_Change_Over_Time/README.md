@@ -29,12 +29,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Monthly subscription acquisition followed a strong upward trend, growing from **3** subscriptions in Jan 2023 to **953** in Dec 2024.
     - Monthly New MRR scaled considerably over time, reaching **$2.27M** in Dec 2024.
     - Subscription acquisition ended the period with a latest month-over-month growth rate of **55.72%** (following early volatility in 2023).
-
-- **Business Implications:**
-    - **Marketing & Growth:** Investigate the primary drivers behind the sharp late-2024 acceleration (such as acquisition channels, pricing changes, or sales initiatives) to replicate those wins in 2025.
-    - **Sales & Product:** Leverage repeat expansion behavior by offering multi-subscription bundles during onboarding, as the **500** unique accounts generated **5,000** total subscriptions.
-    - **Customer Success & Finance:** Monitor cohort retention and early support ticket volume for Q4 2024 cohorts (**953** new subscriptions in Dec 2024 alone) to ensure rapid acquisition translates into long-term recurring revenue rather than early churn.
-
+- **Business Implications:** _(later)_
 - **Status:** _Completed_
 
 ### 2. Monthly Active Recurring Revenue
@@ -55,13 +50,8 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - RavenStack recorded **500** active accounts and **4,514** active subscriptions from Jan 2023 to Dec 2024.
     - Total Active MRR generated reached **$10.16M** in Dec 2024.
     - Total Active ARR generated reached **$121.92M** in Dec 2024.
-
-- **Business Implications:**
-    - **Customer Success & Retention:** Shift priority toward proactive account health monitoring and renewal protection, as all **500** accounts in the customer base are already active and represent the core recurring revenue foundation.
-    - **Product & Account Management:** Analyze which plan tiers and add-ons drive the **4,514** active subscriptions (~9 per account) to build multi-subscription bundles that strengthen expansion and reduce downgrade risk.
-    - **Revenue Operations & Finance:** Investigate the **486-subscription difference** between cumulative new subscriptions (**5,000**) and ending active subscriptions (**4,514**) in a dedicated churn analysis to safeguard the **$121.92M** ARR run rate.
-
-- **Status:** Completed
+- **Business Implications:** _(later)_
+- **Status:** _Completed_
 
 ### 3. Subscription Plan & Billing Mix
 
@@ -78,8 +68,16 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
 
 - **Key Findings:**
-- **Business Implications:**
-- **Status:** In Progress
+    - RavenStack recorded **5,000** new subscriptions from Jan 2023 to Dec 2024:
+        - **Annual** billing accounts for **50.78%** of total new subscriptions.
+        - **Monthly** billing accounts for **49.22%** of total new subscriptions.
+    - Total New ARR generated across the 24-month period reached **$136.06M**.
+    - Total New MRR generated across the 24-month period reached **$11.34M**:
+        - **Enterprise** plan accounts for **74.73% ($8.47M)** of total new MRR
+        - **Pro** plan accounts for **18.57% ($2.11M)** of total new MRR
+        - **Basic** plan accounts for **6.71% ($0.76M)** of total new MRR
+- **Business Implications:** _(later)_
+- **Status:** _Completed_
 
 ### 4. Monthly Subscription Cancellations & Lost Revenue
 
