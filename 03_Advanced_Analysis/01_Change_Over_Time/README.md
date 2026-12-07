@@ -52,10 +52,16 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
 
 - **Key Findings:**
+    - RavenStack recorded **500** active accounts and **4,514** active subscriptions from Jan 2023 to Dec 2024.
+    - Total Active MRR generated reached **$10.16M** in Dec 2024.
+    - Total Active ARR generated reached **$121.92M** in Dec 2024.
 
 - **Business Implications:**
+    - **Customer Success & Retention:** Shift priority toward proactive account health monitoring and renewal protection, as all **500** accounts in the customer base are already active and represent the core recurring revenue foundation.
+    - **Product & Account Management:** Analyze which plan tiers and add-ons drive the **4,514** active subscriptions (~9 per account) to build multi-subscription bundles that strengthen expansion and reduce downgrade risk.
+    - **Revenue Operations & Finance:** Investigate the **486-subscription difference** between cumulative new subscriptions (**5,000**) and ending active subscriptions (**4,514**) in a dedicated churn analysis to safeguard the **$121.92M** ARR run rate.
 
-- **Status:** _In Progress_
+- **Status:** Completed
 
 ### 3. Subscription Plan & Billing Mix
 
