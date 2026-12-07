@@ -89,6 +89,13 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Lost MRR
     - Lost ARR
     - Month-over-Month Change in Lost MRR (%)
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/04_Monthly_Cancellations_Lost_Revenue.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+- **Business Implications:** _(later)_
 - **Status:** In Progress
 
 ### 5. Monthly Account Signups & Seat Footprint
