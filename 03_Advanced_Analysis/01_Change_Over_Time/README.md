@@ -72,6 +72,13 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - New MRR by Plan
     - Subscription Mix (%)
     - Billing Frequency Distribution
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/03_Monthly_Plan_Billing_Mix.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+- **Business Implications:**
 - **Status:** In Progress
 
 ### 4. Monthly Subscription Cancellations & Lost Revenue

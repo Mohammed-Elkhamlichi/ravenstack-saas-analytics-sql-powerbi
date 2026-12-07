@@ -13,6 +13,8 @@ Key Metrics:
 - Billing Frequency Distribution (%)
 ===============================================================================
  */
+-- CREATE OR REPLACE VIEW
+--     reporting.monthly_plan_billing_mix AS (
 WITH
     monthly_plan_billing_metrics AS (
         SELECT
@@ -66,4 +68,5 @@ FROM
 ORDER BY
     month_start,
     plan_tier,
-    billing_frequency;
+    billing_frequency
+    -- );
