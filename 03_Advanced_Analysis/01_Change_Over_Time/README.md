@@ -95,8 +95,13 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
 
 - **Key Findings:**
+    - RavenStack recorded **486** cancelled subscriptions and **427** monthly account cancellation instances _(counted per month, so an account cancelling across multiple months is counted once per month)_ from Jan 2023 to Dec 2024 (**9.72%** overall subscription cancellation rate out of **5,000** new subscriptions).
+    - Cumulative **Lost MRR** across the 24-month period reached **$1.18M**, with cancellations surging in **Dec 2024** to **193** subscriptions (**39.71%** of total cancellations) and **$574.64K** in Monthly Lost MRR (**48.73%** of total Lost MRR).
+    - Cumulative **Lost ARR** across the 24-month period reached **$14.15M**.
+    - in the Q4 of 2024, the Lost Recurring Revenue grew faster every month.
+    - In **Q4 2024**, Monthly Lost MRR accelerated every month—rising **+41%** in Oct (**$110.06K**), **+70%** in Nov (**$187.11K**), and **+207%** in Dec (**$574.64K**).
 - **Business Implications:** _(later)_
-- **Status:** In Progress
+- **Status:** _Completed_
 
 ### 5. Monthly Account Signups & Seat Footprint
 
