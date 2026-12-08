@@ -14,7 +14,7 @@ Key Metrics:
 ===============================================================================
  */
 CREATE OR REPLACE VIEW
-    reporting.monthly_plan_billing_mix AS (
+    reporting.vw_monthly_plan_billing_mix AS (
         WITH
             monthly_plan_billing_metrics AS (
                 SELECT
