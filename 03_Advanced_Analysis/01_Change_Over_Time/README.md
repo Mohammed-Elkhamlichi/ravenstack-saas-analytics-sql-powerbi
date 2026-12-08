@@ -35,7 +35,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 2. Monthly Active Recurring Revenue
 
 - **Business Question:** How do active accounts, Monthly Recurring Revenue (MRR), and Annual Recurring Revenue (ARR) evolve month over month?
-- **SQL File:** [Monthly Active MRR & ARR](./sql/02_Monthly_Active_MRR_ARR.sql)
+- **SQL Analysis:** [View SQL Query](./sql/02_Monthly_Active_MRR_ARR.sql)
+- **SQL View:** `reporting.vw_monthly_active_mrr_arr`
+
 - **Key Metrics:**
     - Active Accounts
     - Active Subscriptions
@@ -56,7 +58,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 3. Subscription Plan & Billing Mix
 
 - **Business Question:** How does the distribution of new subscriptions and recurring revenue change across subscription plans (Basic, Pro, Enterprise) and billing frequencies (Monthly vs. Annual)?
-- **SQL File:** [Subscription Plan & Billing Mix](./sql/03_Monthly_Plan_Billing_Mix.sql)
+- **SQL Analysis:** [View SQL Query](./sql/03_Monthly_Plan_Billing_Mix.sql)
+- **SQL View:** `reporting.vw_monthly_plan_billing_mix`
+
 - **Key Metrics:**
     - New Subscriptions by Plan
     - New MRR by Plan
@@ -82,7 +86,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 4. Monthly Subscription Cancellations & Lost Revenue
 
 - **Business Question:** How many subscriptions are cancelled each month, how many accounts experience cancellations, and how much recurring revenue is lost?
-- **SQL File:** [Monthly Subscription Cancellations & Lost Revenue](./sql/04_Monthly_Cancellations_Lost_Revenue.sql)
+- **SQL Analysis:** [View SQL Query](./sql/04_Monthly_Cancellations_Lost_Revenue.sql)
+- **SQL View:** `reporting.vw_monthly_cancellations_lost_revenue`
+
 - **Key Metrics:**
     - Cancelled Subscriptions
     - Accounts With Cancellations
@@ -106,7 +112,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 5. Monthly Account Signups & Seat Footprint
 
 - **Business Question:** How do new account registrations and their initial seat allocations evolve over time?
-- **SQL File:** [Monthly Account Signups & Seat Footprint](./sql/05_Monthly_Account_Seat_Footprint.sql)
+- **SQL Analysis:** [View SQL Query](./sql/05_Monthly_Account_Seat_Footprint.sql)
+- **SQL View:** `reporting.vw_monthly_account_seat_footprint`
+
 - **Key Metrics:**
     - New Account Signups
     - Total Initial Seats
@@ -128,7 +136,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 6. Monthly Product Feature Usage
 
 - **Business Question:** How does product usage evolve over time, and which features generate the highest engagement across active subscriptions?
-- **SQL File:** [Monthly Product Feature Usage](./sql/06_Monthly_Feature_Usage.sql)
+- **SQL Analysis:** [View SQL Query](./sql/06_Monthly_Feature_Usage.sql)
+- **SQL View:** `reporting.`
+
 - **Key Metrics:**
     - Total Feature Usage
     - Active Subscriptions Using Features
@@ -139,7 +149,9 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 ### 7. Monthly Customer Support Activity
 
 - **Business Question:** How does customer support demand evolve over time, particularly regarding total ticket volume and high-severity issues?
-- **SQL File:** [Monthly Customer Support Activity](./sql/07_Monthly_Support_Activity.sql)
+- **SQL Analysis:** [View SQL Query](./sql/07_Monthly_Support_Activity.sql)
+- **SQL View:** `reporting.`
+
 - **Key Metrics:**
     - Total Support Tickets
     - High-Severity Tickets
