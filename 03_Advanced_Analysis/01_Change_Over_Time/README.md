@@ -110,8 +110,20 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Key Metrics:**
     - New Account Signups
     - Total Initial Seats
-    - Average Initial Seats per Account
-- **Status:** In Progress
+    - Average Initial Seats per
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/05_Monthly_Account_Seat_Footprint.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+    - RavenStack recorded **500** new account signups from Jan 2023 to Dec 2024, averaging **20.83** new signups per month.
+    - Newly registered accounts brought in **10,280** total initial seats, averaging **20.56** initial seats per account.
+    - Monthly new account signups reached a high of **32** in **Nov 2024** and a low of **13** (seen in **Jun 2023** and **Feb 2024**), while monthly initial seats peaked at **755** in **Oct 2024** and bottomed at **161** in **Apr 2023**.
+    - Month-over-month signup growth showed high volatility between **-50%** and **+108%**, marked by major surges in **Mar 2024** (**+108%**, from 13 to 27 signups) and **May 2023** (**+73%**, from 15 to 26), alongside sharp contractions in **Jun 2023** (**-50%**) and **Dec 2024** (**-47%**, dropping from 32 to 17).
+
+- **Business Implications:** _(later)_
+- **Status:** _Completed_
 
 ### 6. Monthly Product Feature Usage
 
@@ -134,3 +146,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Urgent Tickets
     - Ticket Priority Distribution (%)
 - **Status:** In Progress
+
+```
+
+```
