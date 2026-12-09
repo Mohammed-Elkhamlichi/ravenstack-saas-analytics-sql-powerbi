@@ -158,17 +158,30 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Cumulative active subscription-month engagements totaled **22,564** across the 24-month period (reflecting subscriptions that can use multiple features within a month).
     - Month-over-month usage growth stayed balanced between **-13.45%** in **Nov 2023** and **+16.39%** in **Mar 2023**.
 - **Business Implications:** _(later)_
-- **Status:** In Progress
+- **Status:** _Completed_
 
 ### 7. Monthly Customer Support Activity
 
-- **Business Question:** How does customer support demand evolve over time, particularly regarding total ticket volume and high-severity issues?
+- **Business Question:** How do customer support ticket volume, severity distribution, resolution speed, escalations, and customer satisfaction evolve month over month?
 - **SQL Analysis:** [View SQL Query](./sql/07_Monthly_Support_Activity.sql)
-- **SQL View:** `reporting.`
+- **SQL View:** `reporting.vw_monthly_support_activity`
 
 - **Key Metrics:**
-    - Total Support Tickets
-    - High-Severity Tickets
-    - Urgent Tickets
-    - Ticket Priority Distribution (%)
-- **Status:** In Progress
+    - Total Support Tickets & Distinct Accounts Raising Tickets
+    - Ticket Volume & Share (%) by Priority (Urgent, High, Medium, Low)
+    - Escalated Tickets & Escalation Rate (%)
+    - Average Resolution Time (Hours) & First Response Time (Minutes)
+    - Average Customer Satisfaction Score (CSAT)
+    - MoM Ticket Volume Change (%)
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/07_Monthly_Support_Activity.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+    - RavenStack recorded **2,000** total support tickets from **Jan 2023** to **Dec 2024**, with an average resolution time of **35.93 hours**.
+    - Monthly support ticket volume reached a high of **98** in **Dec 2024** and a low of **59** in **Feb 2023**, averaging **83.33** tickets per month.
+    - The monthly escalation rate reached a high of **8.64%** in **May 2024** and a low of **1.20%** in both **Jan 2023** and **Jul 2023**, averaging **4.77%** overall.
+    - Month-over-month ticket volume fluctuated between **-28.92%** (Feb 2023) and **+45.76%** (Mar 2023), reflecting early volatility before stabilizing in 2024
+- **Business Implications:** _(later)_
+- **Status:** _Completed_
