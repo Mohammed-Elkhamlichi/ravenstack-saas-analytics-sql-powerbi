@@ -50,11 +50,17 @@ The project follows an end-to-end analytical workflow:
 6. **Business Intelligence:** Build interactive Power BI dashboards to communicate findings.
 7. **Business Recommendations:** Translate analytical findings into practical recommendations.
 
+## Analysis Modules
+
+| Module | Focus Area | Deliverables | Status |
+| :--- | :--- | :--- | :--- |
+| **[01. Change Over Time Analysis](/03_Advanced_Analysis/01_Change_Over_Time/README.md)** | Month-over-month evolution across subscription acquisition, active MRR/ARR, plan & billing mix, cancellations & lost revenue, account signups & seat footprint, feature usage, and support activity (Jan 2023 – Dec 2024). | 7 PostgreSQL Reporting Views, 7-Page Power BI Dashboard, Executive Findings & Recommendations | Completed |
+
 ## Project Status
 
-<badge color="warning">In Progress</badge>
+**Active — Module 1 Completed**
 
-Currently focused on developing and validating the SQL analysis in PostgreSQL. Power BI dashboards and final business recommendations will follow.
+The **Change Over Time Analysis** (PostgreSQL views, 7-page Power BI dashboard, and business recommendations) is completed and documented. Additional deep-dive modules (cohort retention, churn root-cause segmentation, and account-level LTV) are planned next.
 
 ---
 
