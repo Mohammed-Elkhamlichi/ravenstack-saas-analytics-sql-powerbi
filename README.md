@@ -52,8 +52,8 @@ The project follows an end-to-end analytical workflow:
 
 ## Analysis Modules
 
-| Module | Focus Area | Deliverables | Status |
-| :--- | :--- | :--- | :--- |
+| Module                                                                                   | Focus Area                                                                                                                                                                                                                 | Deliverables                                                                                  | Status    |
+| :--------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- | :-------- |
 | **[01. Change Over Time Analysis](/03_Advanced_Analysis/01_Change_Over_Time/README.md)** | Month-over-month evolution across subscription acquisition, active MRR/ARR, plan & billing mix, cancellations & lost revenue, account signups & seat footprint, feature usage, and support activity (Jan 2023 – Dec 2024). | 7 PostgreSQL Reporting Views, 7-Page Power BI Dashboard, Executive Findings & Recommendations | Completed |
 
 ## Project Status
@@ -63,5 +63,41 @@ The project follows an end-to-end analytical workflow:
 The **Change Over Time Analysis** (PostgreSQL views, 7-page Power BI dashboard, and business recommendations) is completed and documented. Additional deep-dive modules (cohort retention, churn root-cause segmentation, and account-level LTV) are planned next.
 
 ---
+
+## Repository Structure
+
+```text
+ravenstack-saas-churn-analytics/
+├── 01_SETUP_DB/
+│   └── 01_Setup.sql                                # Database schema setup, data ingestion & date cleaning
+│
+├── 02_Exploratory_Data_Analysis/
+│   ├── 01_DataBase.sql                             # Table & schema inspection
+│   ├── 02_Dimensions.sql                           # Categorical dimensions exploration
+│   ├── 03_Dates.sql                                # Timeline & date range coverage
+│   ├── 04_Measures.sql                             # Core KPI & big-number checks
+│   ├── 05_Magnitude.sql                            # Metric distribution across business dimensions
+│   └── 06_Ranking.sql                              # Top-N / Bottom-N performance ranking
+│
+├── 03_Advanced_Analysis/
+│   └──  01_Change_Over_Time/
+│       ├── Exports/                                # Exported summary tables & view outputs
+│       ├── Images/                                 # Power BI dashboard screenshots (01–07)
+│       ├── Power_BI/                               # RavenStack_Change_Over_Time.pbix
+│       ├── SQL/                                    # Monthly reporting views (01–07)
+│       └── README.md                               # Detailed findings & business implications
+│
+├── Dataset/
+│   ├── ravenstack_accounts.csv                     # Customer account metadata
+│   ├── ravenstack_churn_events.csv                 # Subscription cancellation & churn logs
+│   ├── ravenstack_feature_usage.csv                # Product feature interaction events
+│   ├── ravenstack_subscriptions.csv                # Subscription lifecycle, plans & MRR
+│   ├── ravenstack_support_tickets.csv              # Customer support tickets & resolution metrics
+│   └── README.md                                   # Dataset schema & dictionary
+│
+├── assets/                                         # Project banners & visual assets
+└── README.md                                       # Main project documentation
+
+```
 
 _This is an independent portfolio project developed for learning and demonstrating practical data analytics skills._
