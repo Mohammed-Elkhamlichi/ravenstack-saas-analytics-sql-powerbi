@@ -135,15 +135,29 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 
 ### 6. Monthly Product Feature Usage
 
-- **Business Question:** How does product usage evolve over time, and which features generate the highest engagement across active subscriptions?
+- **Business Question:** How do overall product usage volume, active subscription reach, and engagement intensity evolve month over month?
 - **SQL Analysis:** [View SQL Query](./sql/06_Monthly_Feature_Usage.sql)
-- **SQL View:** `reporting.`
+- **SQL View:** `reporting.vw_monthly_feature_usage`
 
 - **Key Metrics:**
-    - Total Feature Usage
-    - Active Subscriptions Using Features
-    - Usage by Feature
-    - Average Usage Per Subscription
+    - Total Feature Usage Events
+    - Total Feature Usage seconds
+    - Active Subscriptions
+    - Active Features Used
+    - Avg Events Per Active Subscription
+    - MoM Usage Change (%)
+- **Power BI Dashboard**
+    - ![View Dashboard Screenshot](./Images/06_Monthly_Feature_Usage.png)
+
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+
+- **Key Findings:**
+    - RavenStack recorded **250,325** total feature usage events across **40** distinct features from Jan 2023 to Dec 2024, averaging **10,430.21** events per month.
+    - Monthly feature usage peaked at **11.43K** in **Oct 2024** and hit a low of **9.48K** in both **Feb 2023** and **Nov 2023**.
+    - Average usage per active subscription reached a high of **11.55** in **Jul 2023** and a low of **10.84** in **Feb 2023**, averaging **11.09** overall.
+    - Cumulative active subscription-month engagements totaled **22,564** across the 24-month period (reflecting subscriptions that can use multiple features within a month).
+    - Month-over-month usage growth stayed balanced between **-13.45%** in **Nov 2023** and **+16.39%** in **Mar 2023**.
+- **Business Implications:** _(later)_
 - **Status:** In Progress
 
 ### 7. Monthly Customer Support Activity
@@ -158,7 +172,3 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
     - Urgent Tickets
     - Ticket Priority Distribution (%)
 - **Status:** In Progress
-
-```
-
-```
