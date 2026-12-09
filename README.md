@@ -55,34 +55,34 @@ The project follows an end-to-end analytical workflow:
 ```text
 ravenstack-saas-churn-analytics/
 ├── 01_SETUP_DB/
-│   └── 01_Setup.sql                                # Database schema setup, data ingestion & date cleaning
+│   └── 01_Setup.sql                            # Database schema setup, data ingestion & date cleaning
 │
 ├── 02_Exploratory_Data_Analysis/
-│   ├── 01_DataBase.sql                             # Table & schema inspection
-│   ├── 02_Dimensions.sql                           # Categorical dimensions exploration
-│   ├── 03_Dates.sql                                # Timeline & date range coverage
-│   ├── 04_Measures.sql                             # Core KPI & big-number checks
-│   ├── 05_Magnitude.sql                            # Metric distribution across business dimensions
-│   └── 06_Ranking.sql                              # Top-N / Bottom-N performance ranking
+│   ├── 01_DataBase.sql                         # Table & schema inspection
+│   ├── 02_Dimensions.sql                       # Categorical dimensions exploration
+│   ├── 03_Dates.sql                            # Timeline & date range coverage
+│   ├── 04_Measures.sql                         # Core KPI & big-number checks
+│   ├── 05_Magnitude.sql                        # Metric distribution across business dimensions
+│   └── 06_Ranking.sql                          # Top-N / Bottom-N performance ranking
 │
 ├── 03_Advanced_Analysis/
 │   └──  01_Change_Over_Time/
-│       ├── Exports/                                # Exported summary tables & view outputs
-│       ├── Images/                                 # Power BI dashboard screenshots (01–07)
-│       ├── Power_BI/                               # RavenStack_Change_Over_Time.pbix
-│       ├── SQL/                                    # Monthly reporting views (01–07)
-│       └── README.md                               # Detailed findings & business implications
+│       ├── Exports/                            # Exported summary tables & view outputs
+│       ├── Images/                             # Power BI dashboard screenshots (01–07)
+│       ├── Power_BI/                           # RavenStack_Change_Over_Time.pbix
+│       ├── SQL/                                # Monthly reporting views (01–07)
+│       └── README.md                           # Detailed findings & business implications
 │
 ├── Dataset/
-│   ├── ravenstack_accounts.csv                     # Customer account metadata
-│   ├── ravenstack_churn_events.csv                 # Subscription cancellation & churn logs
-│   ├── ravenstack_feature_usage.csv                # Product feature interaction events
-│   ├── ravenstack_subscriptions.csv                # Subscription lifecycle, plans & MRR
-│   ├── ravenstack_support_tickets.csv              # Customer support tickets & resolution metrics
-│   └── README.md                                   # Dataset schema & dictionary
+│   ├── ravenstack_accounts.csv                 # Customer account metadata
+│   ├── ravenstack_churn_events.csv             # Subscription cancellation & churn logs
+│   ├── ravenstack_feature_usage.csv            # Product feature interaction events
+│   ├── ravenstack_subscriptions.csv            # Subscription lifecycle, plans & MRR
+│   ├── ravenstack_support_tickets.csv          # Customer support tickets & resolution metrics
+│   └── README.md                               # Dataset schema & dictionary
 │
-├── assets/                                         # Project banners & visual assets
-└── README.md                                       # Main project documentation
+├── assets/                                     # Project banners & visual assets
+└── README.md                                   # Main project documentation
 
 ```
 
