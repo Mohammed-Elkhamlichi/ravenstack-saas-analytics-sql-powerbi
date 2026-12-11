@@ -21,7 +21,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/01_Monthly_Subscription_Acquisition.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **5,000** new subscriptions and **2,935** monthly active subscribing accounts from Jan 2023 to Dec 2024 _(across **500** unique accounts, as individual accounts can add new subscriptions across multiple months)_.
@@ -47,7 +47,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/02_Monthly_Active_MRR_ARR.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **500** active accounts and **4,514** active subscriptions from Jan 2023 to Dec 2024.
@@ -71,7 +71,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/03_Monthly_Plan_Billing_Mix.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **5,000** new subscriptions from Jan 2023 to Dec 2024:
@@ -101,7 +101,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/04_Monthly_Cancellations_Lost_Revenue.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **486** cancelled subscriptions and **427** monthly account cancellation instances _(counted per month, so an account cancelling across multiple months is counted once per month)_ from Jan 2023 to Dec 2024 (**9.72%** overall subscription cancellation rate out of **5,000** new subscriptions).
@@ -125,7 +125,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/05_Monthly_Account_Seat_Footprint.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **500** new account signups from Jan 2023 to Dec 2024, averaging **20.83** new signups per month.
@@ -153,7 +153,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/06_Monthly_Feature_Usage.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **250,325** total feature usage events across **40** distinct features from Jan 2023 to Dec 2024, averaging **10,430.21** events per month.
@@ -181,7 +181,7 @@ _Analyze the month-over-month evolution of RavenStack's key SaaS business metric
 - **Power BI Dashboard**
     - ![View Dashboard Screenshot](./Images/07_Monthly_Support_Activity.png)
 
-    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time.pbix)
+    - [Download Power BI Report](./Power_BI/RavenStack_Change_Over_Time_Analysis.pbix)
 
 - **Key Findings:**
     - RavenStack recorded **2,000** total support tickets from **Jan 2023** to **Dec 2024**, with an average resolution time of **35.93 hours**.
