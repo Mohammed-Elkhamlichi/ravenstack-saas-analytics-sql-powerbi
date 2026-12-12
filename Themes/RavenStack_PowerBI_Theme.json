@@ -1,0 +1,316 @@
+﻿{
+    "name": "RavenStack",
+    "visualStyles": {
+        "slicer": {
+            "RavenStack": {
+                "selection": [{ "singleSelect": true, "selectAllCheckboxEnabled": true }],
+                "header": [{ "show": false, "showRestatement": true }],
+                "items": [{ "textSize": 12 }],
+                "pendingChangesIcon": [{ "show": true }],
+                "visualHeader": [{ "show": true }],
+                "background": [{ "show": true }],
+                "border": [{ "show": true }],
+                "dropShadow": [{ "show": false }],
+                "padding": [{ "right": 10, "left": 10, "top": 20, "bottom": 10 }],
+                "title": [
+                    {
+                        "show": true,
+                        "alignment": "center",
+                        "background": { "solid": { "color": "#0e71cc" } },
+                        "fontColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 0, "Percent": 0 } }
+                                }
+                            }
+                        },
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif"
+                    }
+                ],
+                "subTitle": [{ "show": false }],
+                "divider": [{ "show": false, "width": 2 }],
+                "spacing": [{ "spaceAbovePlotArea": 16 }]
+            }
+        },
+        "areaChart": {
+            "RavenStack": {
+                "labels": [
+                    {
+                        "show": true,
+                        "fontSize": 10,
+                        "enableBackground": false,
+                        "backgroundColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 0, "Percent": 0 } }
+                                }
+                            }
+                        },
+                        "labelPosition": "Above",
+                        "labelDensity": 30,
+                        "enableTitleDataLabel": false,
+                        "enableValueDataLabel": true,
+                        "enableDetailDataLabel": false,
+                        "optimizeLabelDisplay": false,
+                        "color": { "solid": { "color": "#172554" } },
+                        "bold": false,
+                        "labelPrecision": 2
+                    }
+                ],
+                "valueAxis": [
+                    {
+                        "gridlineColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 0, "Percent": -0.1 } }
+                                }
+                            }
+                        },
+                        "gridlineStyle": "solid",
+                        "showAxisTitle": false,
+                        "start": 1,
+                        "show": true
+                    }
+                ],
+                "categoryAxis": [{ "gridlineShow": true }],
+                "zoom": [{ "show": false }],
+                "general": [{ "responsive": true, "keepLayerOrder": false }],
+                "lineStyles": [{ "showMarker": true }],
+                "seriesLabels": [{ "show": false }],
+                "title": [
+                    {
+                        "fontColor": { "solid": { "color": "#172554" } },
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                        "fontSize": 15,
+                        "alignment": "center"
+                    }
+                ],
+                "subTitle": [{ "show": false }],
+                "border": [{ "width": 2, "show": true }],
+                "dropShadow": [{ "show": false, "shadowSpread": 2 }],
+                "padding": [{ "right": 15, "top": 10, "left": 10, "bottom": 10 }],
+                "lockAspect": [{ "show": false }],
+                "background": [{ "show": true }],
+                "visualHeader": [{ "show": true }]
+            }
+        },
+        "clusteredColumnChart": {
+            "RavenStack": {
+                "labels": [
+                    {
+                        "show": true,
+                        "fontSize": 10,
+                        "labelDensity": 100,
+                        "color": { "solid": { "color": "#172554" } }
+                    }
+                ],
+                "zoom": [{ "show": false }],
+                "valueAxis": [
+                    {
+                        "labelPrecision": 0,
+                        "switchAxisPosition": false,
+                        "showAxisTitle": false,
+                        "fontSize": 10
+                    }
+                ],
+                "title": [
+                    {
+                        "fontColor": { "solid": { "color": "#172554" } },
+                        "background": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 0, "Percent": 0 } }
+                                }
+                            }
+                        },
+                        "alignment": "center",
+                        "show": true,
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                        "fontSize": 15,
+                        "heading": "Heading2"
+                    }
+                ],
+                "subTitle": [{ "show": false }],
+                "dropShadow": [{ "show": false, "shadowSpread": 2 }],
+                "border": [{ "width": 2, "show": true }],
+                "visualHeader": [{ "show": true }],
+                "padding": [{ "left": 10, "top": 10, "right": 10, "bottom": 10 }],
+                "background": [{ "show": true }]
+            }
+        },
+        "cardVisual": {
+            "RavenStack": {
+                "value": [
+                    {
+                        "$id": "default",
+                        "fontSize": 40,
+                        "fontColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 2, "Percent": -0.25 } }
+                                }
+                            }
+                        },
+                        "horizontalAlignment": "center",
+                        "bold": false,
+                        "italic": false,
+                        "underline": false,
+                        "fontFamily": "'Segoe UI Semibold', wf_segoe-ui_semibold, helvetica, arial, sans-serif"
+                    }
+                ],
+                "label": [
+                    {
+                        "$id": "default",
+                        "fontSize": 14,
+                        "fontColor": { "solid": { "color": "#172554" } },
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif"
+                    }
+                ],
+                "cardCalloutArea": [
+                    {
+                        "$id": "default",
+                        "show": true,
+                        "backgroundFillColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 0, "Percent": 0 } }
+                                }
+                            }
+                        },
+                        "rectangleRoundedCurveCustomStyle": true
+                    }
+                ],
+                "outline": [{ "$id": "default", "weight": 4, "show": false }],
+                "referenceLabelLayout": [{ "$id": "default", "position": "right" }],
+                "accentBar": [
+                    {
+                        "$id": "default",
+                        "show": true,
+                        "width": 10,
+                        "color": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 2, "Percent": -0.25 } }
+                                }
+                            }
+                        },
+                        "position": "Top"
+                    }
+                ]
+            }
+        },
+        "lineChart": {
+            "RavenStack": {
+                "labels": [
+                    {
+                        "show": true,
+                        "enableTitleDataLabel": false,
+                        "enableDetailDataLabel": false,
+                        "enableBackground": false,
+                        "leaderLines": false,
+                        "fontSize": 10,
+                        "color": { "solid": { "color": "#172554" } },
+                        "labelDensity": 50,
+                        "labelPosition": "Auto",
+                        "minimumOffset": 8,
+                        "optimizeLabelDisplay": false,
+                        "maximumOffset": 10,
+                        "showBlankAs": "0"
+                    }
+                ],
+                "seriesLabels": [{ "show": false }],
+                "lineStyles": [
+                    {
+                        "showMarker": true,
+                        "markerShape": "circle",
+                        "strokeColor": {
+                            "solid": {
+                                "color": {
+                                    "expr": { "ThemeDataColor": { "ColorId": 2, "Percent": 0 } }
+                                }
+                            }
+                        },
+                        "strokeWidth": 4,
+                        "lineChartType": "smooth",
+                        "strokeLineJoin": "round",
+                        "lineStyle": "solid",
+                        "areaShow": true,
+                        "markerColor": { "solid": { "color": "#118DFF" } },
+                        "markerSize": 5,
+                        "interpolationSmooth": "cardinal",
+                        "interpolationSmoothParam": 50
+                    }
+                ],
+                "dataPoint": [{ "transparency": 83 }],
+                "categoryAxis": [{ "show": true, "showAxisTitle": false, "axisType": "Scalar" }],
+                "valueAxis": [
+                    {
+                        "invertAxis": false,
+                        "roundRange": false,
+                        "show": true,
+                        "showAxisTitle": false,
+                        "gridlineShow": true,
+                        "switchAxisPosition": false,
+                        "fontSize": 11,
+                        "end": 3,
+                        "start": -0.5
+                    }
+                ],
+                "zoom": [{ "show": false }],
+                "markers": [{ "borderShow": false }],
+                "title": [
+                    {
+                        "alignment": "center",
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                        "fontColor": { "solid": { "color": "#172554" } }
+                    }
+                ],
+                "subTitle": [{ "show": false }],
+                "visualHeader": [{ "show": true }],
+                "divider": [{ "show": false, "style": "solid", "ignorePadding": true }],
+                "padding": [{ "right": 20, "left": 20, "top": 20, "bottom": 20 }]
+            }
+        },
+        "pieChart": {
+            "RavenStack": {
+                "labels": [{ "fontSize": 10, "position": "outside", "background": "auto" }],
+                "legend": [{ "position": "TopCenter", "fontSize": 11 }],
+                "slices": [{ "startAngle": 21 }],
+                "subTitle": [{ "show": false }],
+                "title": [
+                    {
+                        "fontSize": 15,
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                        "fontColor": { "solid": { "color": "#172554" } },
+                        "alignment": "center"
+                    }
+                ]
+            }
+        },
+        "columnChart": {
+            "RavenStack": {
+                "legend": [{ "position": "TopCenter", "fontSize": 11, "showTitle": false }],
+                "subTitle": [{ "show": false }],
+                "title": [
+                    {
+                        "fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                        "fontColor": { "solid": { "color": "#172554" } },
+                        "alignment": "center",
+                        "fontSize": 15
+                    }
+                ],
+                "labels": [
+                    {
+                        "show": false,
+                        "labelDensity": 100,
+                        "enableTitleDataLabel": false,
+                        "fontSize": 10,
+                        "color": { "solid": { "color": "#172554" } },
+                        "labelPosition": "Auto"
+                    }
+                ]
+            }
+        },
+        "textbox": { "RavenStack": { "padding": [{ "top": 10, "left": 10 }] } }
+    }
+}
